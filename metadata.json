@@ -1,0 +1,6 @@
+{
+  "name": "Microfluidic Design & Experiment Advisor (MDEA)",
+  "description": "Plataforma inteligente de apoio ao desenho experimental, seleção de arquiteturas microfluídicas, cálculo de dinâmica de fluidos e protocolos Organ-on-a-Chip.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
